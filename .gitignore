@@ -9,4 +9,4 @@ target/
 .vscode/
 out/
 aoc
-tests
+aoc2025/tests
