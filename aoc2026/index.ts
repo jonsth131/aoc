@@ -20,7 +20,7 @@ if (day) {
   await runSolution(parseInt(day));
 } else {
   console.log("Running all days");
-  for (let i = 1; i <= 25; i++) {
+  for (let i = 1; i <= 12; i++) {
     await runSolution(i);
   }
 }

@@ -25,3 +25,7 @@ Solutions written in Go
 ## 2025
 
 Solutions written in Pascal
+
+## 2026
+
+Solutions written in TypeScript
